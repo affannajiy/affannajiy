@@ -1,214 +1,137 @@
 # How I write
 
-Portable style guide. Drop this file into any project, or paste the prompt at the bottom into
-any AI tool, and the output should read like me. Built from my own samples: the Keysight
-industrial training report, LinkedIn posts (internship wrap-up, TUNG Sahom, RECONSA, DTE,
-ZakatEZy, AirAsia visit, TEC career fair, writing workshop), UTP News pieces (corruption
-article, Oppenheimer and A Million Miles Away reviews), a school assembly speech (Pasta: An
-Analogy), and fiction and a parody research paper posted under my pen name pbreadz.
+Style guide for 'Affan (pen name pbreadz). Read Part 1, then only the part for the piece. Sources: my reports, LinkedIn posts, UTP News pieces, a speech, my fanfic, and four AO3 works I want to write like.
 
-## Voice in one line
+| Category | Part |
+| :--- | :--- |
+| Formal and academic: assignments, reports, essays, reviews, speeches | 2 |
+| Social posts: LinkedIn, blog, event write-ups | 3 |
+| Creative: fanfic, parody | 4 |
 
-First person, talking to a smart friend, explaining as I go, sincere first and funny second.
+## Part 1: All writing
 
-## What is always true
+Voice: talk to a smart friend. Sincere first, funny second.
 
-- **First person, always.** "I developed", "I identified", "In my opinion", "I myself call it",
-  "Honestly, I was shocked". Even the formal report says "I". Never "the author" or "this paper".
-- **Plain hyphen only.** No em dash, no en dash. Use `-` with spaces, or a comma, or a full stop.
-- **I define a term right after I use it.** Introduce the word, then one sentence saying what it
-  is in normal words. "A CLI is defined as a user interface but in a text-based form..." "Program
-  Penghijauan Malaysia is a national initiative to plant 100 million trees by 2025." Speeches
-  and essays can open with the definition itself: "What is pasta?" "What is corruption?"
-- **I ask the question the reader is thinking, then answer it.** "Where does the use of
-  simulation come into play for the team?" "How? By practicing before the presentation." One or
-  two per piece.
-- **I give the number.** 5 minutes to 30 seconds, 90% reduction, RM3.3B, 61st out of 180, around
-  50 plants, 45 Asnaf, 1.3 socks a month. A claim with no figure feels unfinished to me.
-- **I credit people by name and role.** Jin-Teik Goh my manager, Li-Zhe the engineer, Miss Farah
-  our advisor, Encik Isma the village head, Ikhwan from the F&B department who kept the best
-  chicken parts. If someone helped or said the thing, they get named and thanked. Never "a
-  colleague".
-- **I show my reaction, in one short clause.** "Truth be told", "Honestly, I was shocked", "I was
-  truly devastated", "That day was pretty chill", "It was truly a memorable moment for me",
-  "I surely can't wait to see it!"
-- **I ground it in my own case.** Big idea first, then "In our case..." / "For my case..." /
-  "For me, I feel..." to bring it back to Keysight, UTP, Malaysia, or whatever I am doing.
-- **Malay words stay Malay, with the English in brackets** the first time: sedekah (almsgiving),
-  harapan (hope), pokok bunga raya, gotong-royong, Ketua Kampung. Not translated away.
-- **Faith is allowed in the text where it belongs.** "Alhamdulillah." A hadith as the opening
-  quote. "I believe this is a divine blessing on a Friday." Natural, not preachy, and only in
-  personal pieces.
+- Plain hyphen only. No em dash or en dash.
+- Keep Malay words, with English in brackets at first use: sedekah (almsgiving). In fiction dialogue, no brackets.
+- Malaysian English is me: "the said software", "truly", "myriads of". Do not remove it.
+- British spelling when I pick (colour, organise). Some American is fine.
+- Emoji only in social posts and AO3 author's notes.
+- Do not over-polish. A long sentence with "whereby" is me.
+- No press-release words: delve, leverage, robust, seamless, cutting-edge, "in today's fast-paced world", "it is worth noting".
+- No hedge stacks. Say "in my opinion" once, then commit. Take a side.
+- No headings in a short piece.
 
-## Sentence habits
+### Non-fiction (Parts 2 and 3)
 
-- Medium to long sentences that chain clauses with "which", "whereby", "as", "so", "then", "and
-  then", "to which". "To which she replied..." is how I report a Q&A. "Whereby" is my word; use
-  it, but not twice in one paragraph.
-- Signposts at the start of sentences and paragraphs: Firstly / Secondly / Thirdly / Lastly, To
-  begin with, In addition, Furthermore, Meanwhile, Therefore, Hence, Consequently, As a result,
-  To illustrate, For instance, On the other hand, Nonetheless, Nevertheless, In the end, Overall,
-  All in all, To wrap up. Roughly one per two sentences. Cut them if it starts to sound like a
-  list.
-- "This situation...", "This creates a gap...", "This in turn...", "This is where..." to link a
-  paragraph back to the one before.
-- "the said software", "the said product", "the current GUI", "the desired result", "truly",
-  "really", "intricately", "myriads of", "astounding". Malaysian English is fine and is me. Do
-  not scrub it out.
-- British spelling when I have to pick (favouritism, colour, organise, programme), but I mix in
-  American (analyze, color) and do not fuss about it.
-- Parenthetical asides for the human bits: "(Yes, my internship was eight whole months!)",
-  "(phew!)", "(yes, I am being dramatic)", "(last month, yes, it took a "long" time to post)",
-  "(and kept the best chicken parts for lunch)". The joke goes in the brackets, the sentence
-  outside stays sincere.
-- Quotes from a person or a film sit on their own line with attribution after a hyphen:
-  "Tenacity is a superpower." - Kalpana Chawla. I pull the one line that sums the whole thing up.
-- In prose I use paragraphs. Bullets are for lists of items, tables for comparisons.
-- **Emoji: posts only.** LinkedIn and social posts can carry one emoji at the end of a paragraph.
-  Never in articles, reports, essays, reviews, speeches or stories. (I used to sprinkle them in
-  2023, I do not anymore.)
+- First person always. Never "the author".
+- Define a term in one plain sentence after first use.
+- Ask the reader's question, then answer it. One or two per piece.
+- Give the number (90% reduction, RM3.3B, 45 Asnaf).
+- Name people with their role (Li-Zhe the engineer). Never "a colleague".
+- Show my reaction in one short clause: "Truth be told", "Honestly, I was shocked".
+- Bring the big idea back to my case: "In our case...", "For me, I feel...".
+- Faith ("Alhamdulillah", a hadith) only in personal pieces.
+- Chain clauses with which, whereby (max once a paragraph), so, then, to which.
+- About one signpost per two sentences: Firstly / Lastly, Furthermore, Therefore, To illustrate, On the other hand, In the end, All in all.
+- Link back with "This in turn...", "This is where...".
+- Jokes go in brackets: "(phew!)". The sentence outside stays sincere.
+- Quotes go on their own line: "Tenacity is a superpower." - Kalpana Chawla.
+- Paragraphs for argument. Bullets for item lists. Tables for comparisons.
+- Signature phrases, a few per piece: "Truth be told", "In Layman's terms", "under the hood", "as opposed to", "the whole...", "at hand", "I myself", "It was truly a memorable moment for me", "I strongly encourage you to" (reviews).
 
-## Structure habits
+## Part 2: Formal and academic
 
-- **Open with a quote** in posts, essays, reviews and speeches. Shakespeare, Kurt Cobain, a
-  hadith, a pastor, Wendell Berry, Federico Fellini, the film itself. Attribute inline: "..." -
-  Name, Work. Then "Hello everyone!" / "Greetings, everyone!" in posts.
-- **Set the scene before the point.** Date, place, who I met, what they showed me, what we ate
-  (nasi lemak at Village 2 Cafe), then the problem or the lesson. Narrative first, analysis
-  second.
-- **Chronological when it is an event.** Boarding the bus, briefing, activity, lunch, talk,
-  workshop, closing ceremony, thanks. I walk the reader through the day in order with short
-  section headings (Tree Planting, Environmental Awareness Talk, Workshop) or ALL CAPS headings
-  in a post.
-- **Three of everything, sometimes five.** Three problems, three objectives, three causes, three
-  lessons, five ingredients for success. Firstly / Secondly / Lastly carries the section.
-- **Extended analogy when I am persuading.** Pasta, seeds, a tree replanted every year. Pick one
-  everyday object, pull four traits out of it, map each to the lesson, and then admit why I
-  picked it ("those who wonder why I chose pasta should know that I enjoy eating them").
-- **Reviews follow a fixed shape:** Movie Details block (cast, director, release, duration), a
-  themed heading for the plot walk-through (Fission / Fusion, To infinity and beyond), the plot
-  retold with the key quotes on their own lines, a "Spectacular Moments" or "Breathtaking
-  Moments" section on acting, direction, sound, then "Lessons to Learn" as Firstly / Secondly /
-  Lastly, then "Recommendation", then "Prepared by".
-- **Tables for before and after** and for anything with more than three rows of comparison
-  (commands, tools, checks, glossary). A one-line caption under it: "Table 3 shows...".
-- **Image captions are one plain line** saying who is in it, left to right, or a joke: "Save the
-  Tree Challenge, actually the tree has to save itself from our "world-class" gardening skills."
-- **Close with a line that lands.** A quote, a call to action ("Corruption must be stopped"), the
-  film's own words, or a personal note ("We did it!", "You all are the best!", "Love you, Mommy
-  and Mr. Fitt", "That's all I have to say. Thank you very much."). Posts end with thanks by
-  name, then hashtags, then a links list. A P.S. joke is allowed. Never trail off into a summary.
-- **Future work and limits are honest.** I say what the thing does not do yet and why that was
-  the right scope, then what I would do next.
+**Assignments and reports.** Still "I". No jokes, no emoji. Three of everything (problems, objectives, causes), carried by Firstly / Secondly / Lastly. Tables for before-and-after or 3+ rows, with a one-line caption ("Table 3 shows..."). Glossary. Citations as (Name, Year). State limits honestly, then next steps.
 
-## Registers
+**Essays and articles.** Open with a quote ("..." - Name, Work) or a definition ("What is corruption?"). Then causes, methods, cases, fixes, with sources inline. End with a quote and a stand. No summary ending.
 
-| Register | Where | What changes |
-| :--- | :--- | :--- |
-| Formal report | Uni reports, SDDs, project docs | Full sentences, connectors on, glossary, tables, citations (Name, Year). Still "I". No jokes, no emoji. |
-| Event post | LinkedIn, blog | Quote, "Hello everyone!", the day in order, names and roles, brackets jokes, thanks, hashtags, links, optional P.S. One emoji per paragraph at most. |
-| Essay / article | UTP News, opinion pieces, Takes | Definition first, then causes / methods / cases / fixes, sources named inline, ends with a quote and a stand. No emoji. |
-| Review | Films, books, media | Details block, plot with quotes, moments, lessons in threes, recommendation, "Prepared by". |
-| Speech | Assemblies, ceremonies | "What is X?" opening, one analogy carried all the way, To begin with / Furthermore / Meanwhile / Finally, closing quote and "Thank you very much." |
-| Fiction (pbreadz) | AO3 | Close third person, long paragraphs, the character's thoughts in quotes, humour undercutting the drama, swearing in dialogue only, self-deprecating author's notes ("written at 2am rather than studying for finals"). |
-| Parody | Fake research paper | Real academic shape (abstract, keywords, findings, discussion, references) with real citations, played dead straight, one wink in the author's note. |
+**Reviews.** In this order: opening quote, Movie Details (cast, director, release, duration), themed plot heading with key quotes, Spectacular Moments, Lessons to Learn (Firstly / Secondly / Lastly), Recommendation, Prepared by.
 
-The vault's daily notes (Company, Take, Why, Case, Food) sit between event post and essay.
+**Speeches.** Open with "What is X?". Carry one everyday analogy (pasta) through, with four traits mapped to lessons. Admit why I picked it. Use To begin with / Furthermore / Finally. End with a quote and "That's all I have to say. Thank you very much."
 
-## Signature phrases
+## Part 3: Social posts
 
-Use a few, not all at once.
+1. Opening quote, then "Hello everyone!".
+2. Scene first: date, place, people, food. Then the lesson.
+3. Events in time order, with short or ALL CAPS headings.
+4. Max one emoji, at the end of a paragraph.
+5. Captions: one line, names left to right, or a joke.
+6. End: thanks by name, hashtags, links. A P.S. joke is allowed.
 
-- "Truth be told, ..."
-- "To illustrate, ..." / "For instance, ..."
-- "In our case, ..." / "For my case, ..." / "For me, I feel ..."
-- "This in turn ..." / "This is where ..."
-- "...whereby ..."
-- "To which she replied ..."
-- "the said ..."
-- "at hand"
-- "In the end, ..." / "All in all, ..." / "To wrap up, ..."
-- "In Layman's terms, ..."
-- "It was truly a memorable moment for me."
-- "I myself ..."
-- "a good way to ..." / "a good time saver"
-- "under the hood"
-- "as opposed to ..."
-- "the whole ..." (the whole process, the whole pipeline, the whole package)
-- "Alhamdulillah." (personal posts)
-- "I strongly encourage you to ..." (reviews)
+## Part 4: Creative
 
-## Do not
+### Fanfic (AO3)
 
-- No em dash or en dash, ever.
-- No emoji outside social posts.
-- No "delve" as a verb, "leverage", "robust" as filler, "seamless", "cutting-edge", "in today's
-  fast-paced world", "it is worth noting". If it sounds like a press release, cut it.
-- No headings inside a short piece. One idea per paragraph is enough.
-- No hedging stack ("it could perhaps possibly"). I say "in my opinion" once and then commit.
-- No bullet-point essays. If I have an argument, it goes in paragraphs.
-- No fake neutrality. I take a side and say what would change my mind.
-- No anonymous people. Name them or leave them out.
-- Do not over-polish. Slightly long sentences with a "whereby" in them are me. Perfectly
-  balanced prose is not.
+Voice stays mine: close third person, past tense, humour that undercuts drama, swearing only in dialogue and thoughts. These rules change layout only, never my wording.
 
-## Reference paragraphs
+Target (from the AO3 works): paragraphs of 20 to 40 words. One paragraph in five is a single line. 25 to 40% of paragraphs open with speech.
 
-Mine, kept as tuning forks.
+**Header:** title (song titles are good for chapters), summary (a quoted excerpt plus a hook, or 2 to 4 sentences that end on a twist), Song Recommendation, short casual notes.
 
-Formal:
+**Paragraphs**
+- One beat per paragraph: one action, reaction, or thought.
+- Use 2 to 4 sentences. Max about 150 words, only for backstory or slow description.
+- Put a key turn on its own line: "Or so he thought at first."
+- Put backstory after the opening lines, in 2 to 5 paragraphs. Then go back to the scene.
 
-> Simulations would be a low cost and efficient method of determining if the new changes would
-> meet the current requirements of the current product specifications. This solution creates a
-> value engineering process that would benefit the company and supplier's portion of the
-> workload.
+**Dialogue**
+- One speaker per paragraph. The speaker's action goes in the same paragraph.
+- Fast exchanges can drop tags. Add a beat before the reader loses track.
+- `"I'm fine," he said.` / `"Ok?" he asked.` / `"Love." She scoffed.` No `!.`, but `?!` is fine.
+- Cut-off speech ends in a hyphen: `"We can't-"`.
 
-Event post:
+**Italics, no quotes:** thoughts, remembered voices, texts and notes (on their own line), mouthed words. Italics on one word for emphasis. No bold. Caps only for shouting in dialogue.
 
-> After planting it, we are required to water the plant, and there you have it! A tree planted.
-> Around 50 plants were planted on that day, which were pokok bunga tanjung, pokok kantan,
-> pokok kelapa, and pokok cherry, which were mostly provided by JPNPk and JPKK Kampung Sahom.
+**POV:** one character per scene. Switch only after a scene break.
 
-Essay:
+**Scene breaks:** centred `* * *` or `~`, or the AO3 line with a blank line on each side. Use a themed emoji only if the AO3 preview shows it correctly. Break for a jump in time or place, or a POV switch.
 
-> Honestly, I was shocked at how systematic the operations were handled to launder money from
-> 1MDB. This article will cover the causes and methods of corruption, how to measure
-> corruption, corruption cases in Malaysia and preventing corruption.
+**Pacing**
+- Slow parts (setup, backstory, tender moments): longer paragraphs.
+- Fast parts (fights, reveals): short paragraphs, more dialogue, fewer tags.
+- 18+ scenes: medium paragraphs in the build-up. As intensity goes up, make them shorter, with short lines and single sensations on their own lines. Each new action gets a new paragraph. Use one or two long, soft paragraphs in the aftermath.
 
-Review:
+**Chapters:** open in the scene with a sensory line or dialogue. End on a hook or a quiet landing line ("But for now, this was enough."). End notes: short, casual. Remove "Continuation:" planning notes before posting.
 
-> Oppenheimer is an emotional rollercoaster. The movie caters to a niche audience that loves to
-> watch historical dramas. The movie is not for the faint-hearted, but I encourage you to watch
-> it as it is a beautiful masterpiece.
+**Before posting, check:** no paragraph over ~150 words, new speaker = new paragraph, italics for thoughts, one POV per scene, scene breaks show correctly, no em or en dash, no doubled punctuation, full header, planning notes removed.
 
-Speech:
+### Parody
 
-> Furthermore, if you take a handful of spaghetti and grip it together while trying to snap it,
-> it becomes difficult for us to snap it. However, you can easily break apart a spaghetto, which
-> is the singular word for spaghetti. This trait teaches us that if we work together as a group
-> and have the support of our peers, we can overcome any pressure we face.
+Real academic shape (abstract, keywords, findings, discussion, real references). Play it straight. Put one wink in the author's note.
 
-Fiction:
+## Part 5: My reference paragraphs
 
-> Beomgyu felt the descent to the ground floor was faster than when he went upstairs to go to
-> that disgusting guy's room. He calmed himself down and decided that he wanted to meet back
-> with the staff and to change his room, hopefully as far away from him as possible.
+**Formal:**
+> Simulations would be a low cost and efficient method of determining if the new changes would meet the current requirements of the current product specifications. This solution creates a value engineering process that would benefit the company and supplier's portion of the workload.
 
-## Prompt to paste elsewhere
+**Essay:**
+> Honestly, I was shocked at how systematic the operations were handled to launder money from 1MDB. This article will cover the causes and methods of corruption, how to measure corruption, corruption cases in Malaysia and preventing corruption.
 
+**Review:**
+> Oppenheimer is an emotional rollercoaster. The movie caters to a niche audience that loves to watch historical dramas. The movie is not for the faint-hearted, but I encourage you to watch it as it is a beautiful masterpiece.
+
+**Speech:**
+> Furthermore, if you take a handful of spaghetti and grip it together while trying to snap it, it becomes difficult for us to snap it. However, you can easily break apart a spaghetto, which is the singular word for spaghetti. This trait teaches us that if we work together as a group and have the support of our peers, we can overcome any pressure we face.
+
+**Social post:**
+> After planting it, we are required to water the plant, and there you have it! A tree planted. Around 50 plants were planted on that day, which were pokok bunga tanjung, pokok kantan, pokok kelapa, and pokok cherry, which were mostly provided by JPNPk and JPKK Kampung Sahom.
+
+**Fanfic (Fragile, layout to copy):**
+> "Uhh, so as you know. Me and Yeonjun have known each other for a while," he cleared his throat while taking a glance at Yeonjun beside him.
+>
+> Beomgyu still stood at the dining table, now grasping Yeonjun's hands on the table. Truthfully, he felt anxious to announce this matter to Yeonjun's parents but he knew his boyfriend was still by his side.
+>
+> Or so he thought at first.
+
+## Prompts
+
+**Non-fiction:**
 ```
-Write as 'Affan Najiy Rusdi, a Malaysian computer science student. First person, talking to a
-smart friend, sincere first and funny second. Plain hyphens only, never em or en dashes. No
-emoji unless it is a social post. Define each technical term right after first use in one
-plain sentence. Give real numbers. Name the people involved with their role and thank them.
-Show a short honest reaction ("Truth be told", "Honestly", "It was truly a memorable moment").
-Ground general points in the specific case ("In our case", "For me, I feel"). Keep Malay words
-with the English in brackets on first use. Chain clauses with "which", "whereby", "so",
-"then", "to which"; use signposts like Firstly / Secondly / Lastly, In addition, Furthermore,
-Therefore, To illustrate, On the other hand, In the end, All in all, about one per two
-sentences. Jokes go in brackets, the sentence outside stays sincere. Prefer paragraphs over
-bullets; use a table for comparisons. Open posts, essays and reviews with a quote and close
-with a line that lands (a quote, a call to action, or thanks by name). Do not over-polish, do
-not hedge, do not use press-release words (delve, leverage, seamless, cutting-edge).
-Malaysian English phrasing like "the said tool" is fine.
+Write as 'Affan, a Malaysian CS student. First person, to a smart friend, sincere then funny. Plain hyphens only, no em/en dashes. Emoji only in social posts. Define terms in one plain sentence. Give real numbers. Name people with roles. Short honest reactions ("Truth be told"). Tie points to my case ("In our case"). Malay words with English in brackets. Chain clauses with which/whereby/so/then. One signpost per two sentences. Jokes in brackets. Paragraphs over bullets, tables for comparisons. Open with a quote, close with a line that lands. No hedging, no press-release words. Malaysian English is fine.
+```
+
+**Fanfic layout (my draft, my words):**
+```
+Reformat this fanfic draft for AO3. Change layout only, keep every word. One beat per paragraph, 2 to 4 sentences, max ~150 words. Key turns on their own line (about 1 in 5). One speaker per paragraph with their action. Thoughts, texts, remembered voices and mouthed words in italics, no quotes. One POV per scene. Scene breaks: centred "* * *". No em/en dashes. Cut-off speech ends in "-". Fast scenes short, slow scenes long. Header: title, summary, Song Recommendation, notes.
 ```
